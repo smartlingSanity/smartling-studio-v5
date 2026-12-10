@@ -11,6 +11,7 @@ export default defineCliConfig({
    * Learn more at https://www.sanity.io/docs/cli#auto-updates
    */
   deployment: {
+    appId: 'wxiscxljzkhrsj3ccg3j0j3a',
     autoUpdates: false,
   },
 })
